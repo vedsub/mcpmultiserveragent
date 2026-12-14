@@ -18,3 +18,6 @@ def make_fs_toolset(tool_filter=None) -> McpToolset:
         ),
         tool_filter=tool_filter,
     )
+    
+# fs_agent/toolset.py  (ADD)
+READ_ONLY_TOOLS = ['read_text_file', 'read_file', 'list_directory', 'search_files', 'get_file_info']
