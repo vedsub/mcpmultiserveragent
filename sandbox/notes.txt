@@ -1,0 +1,2 @@
+# sandbox/notes.txt
+Meeting notes: ship the refund agent on Friday. Remember to rotate the API keys.
