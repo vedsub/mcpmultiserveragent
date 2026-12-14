@@ -14,3 +14,7 @@ def make_github_toolset(tool_filter=None) -> McpToolset:
         ),
         tool_filter=tool_filter,
     )
+    
+# github_agent/toolset.py  (ADD)
+READ_ONLY_TOOLS = ['get_me', 'search_repositories', 'get_file_contents', 'list_issues',
+                   'list_commits', 'list_pull_requests', 'search_code']
